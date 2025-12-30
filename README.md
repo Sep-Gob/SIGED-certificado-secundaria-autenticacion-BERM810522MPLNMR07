@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-BERM810522MPLNMR07
+BERM810522MPLNMR07
